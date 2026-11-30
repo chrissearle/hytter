@@ -6,7 +6,7 @@ import kotlinx.serialization.json.Json
 import java.util.Base64
 
 private fun fakeJwt(payloadJson: String): String {
-    val header = Base64.getUrlEncoder().withoutPadding().encodeToString("{\"alg\":\"none\"}".toByteArray())
+    val header = Base64.getUrlEncoder().withoutPadding().encodeToString("""{"alg":"none"}""".toByteArray())
     val payload = Base64.getUrlEncoder().withoutPadding().encodeToString(payloadJson.toByteArray())
     return "$header.$payload.signature"
 }

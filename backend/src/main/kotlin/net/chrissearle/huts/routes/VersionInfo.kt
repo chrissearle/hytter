@@ -1,7 +1,6 @@
 package net.chrissearle.huts.routes
 
 import arrow.core.raise.catch
-import arrow.core.raise.context.raise
 import arrow.core.raise.either
 import io.ktor.server.routing.Route
 import io.ktor.server.routing.get

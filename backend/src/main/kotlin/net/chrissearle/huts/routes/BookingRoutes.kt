@@ -14,15 +14,11 @@ import io.ktor.server.routing.post
 import io.ktor.server.routing.put
 import kotlinx.datetime.LocalDate
 import net.chrissearle.huts.api.ApiError
-import net.chrissearle.huts.api.BookingNotFound
 import net.chrissearle.huts.api.DatabaseCallFailed
-import net.chrissearle.huts.api.InvalidBookingId
 import net.chrissearle.huts.api.InvalidDateRange
 import net.chrissearle.huts.api.NotBookingOwner
-import net.chrissearle.huts.api.PrincipalMissing
 import net.chrissearle.huts.api.respond
 import net.chrissearle.huts.domain.BookingInput
-import net.chrissearle.huts.domain.BookingRecord
 import net.chrissearle.huts.domain.currentSeasonRange
 import net.chrissearle.huts.repository.BookingRepository
 import net.chrissearle.huts.security.AUTH_PROVIDER_NAME
