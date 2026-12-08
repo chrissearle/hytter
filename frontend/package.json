@@ -36,7 +36,7 @@
     "prettier": "3.10.2",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   },
   "packageManager": "pnpm@12.26.0",
   "lint-staged": {
