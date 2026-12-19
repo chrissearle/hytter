@@ -16,7 +16,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@iconify-json/lucide": "1.2.166",
+    "@iconify-json/lucide": "1.2.167",
     "@iconify-json/simple-icons": "1.2.107",
     "@nuxt/scripts": "1.4.0",
     "@nuxt/ui": "4.13.2",
