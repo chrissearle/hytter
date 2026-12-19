@@ -18,7 +18,7 @@
   "dependencies": {
     "@iconify-json/lucide": "1.2.167",
     "@iconify-json/simple-icons": "1.2.107",
-    "@nuxt/scripts": "1.4.0",
+    "@nuxt/scripts": "1.4.1",
     "@nuxt/ui": "4.13.3",
     "@prometheus-io/client": "0.16.1",
     "h3": "1.15.11",
