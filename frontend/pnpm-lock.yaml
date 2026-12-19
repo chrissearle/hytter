@@ -195,8 +195,8 @@ importers:
         specifier: 1.4.0
         version: 1.4.0(b61ea75c6c3c447c5173252e904fb81b)
       '@nuxt/ui':
-        specifier: 4.13.2
-        version: 4.13.2(9cfb23592a02fb7bbd0fe4dde87302d8)
+        specifier: 4.13.3
+        version: 4.13.3(9cfb23592a02fb7bbd0fe4dde87302d8)
       '@prometheus-io/client':
         specifier: 0.16.1
         version: 0.16.1
@@ -1057,8 +1057,8 @@ packages:
     peerDependencies:
       '@nuxt/kit': '>=3.0.0'
 
-  '@nuxt/ui@4.13.2':
-    resolution: {integrity: sha512-Y3yPEC23sdafbiNrYCf5xZN3+g1Zgl3emfUi5REgg/Gmog2QvHt4KGBfufT+ryL87p4OVBVG5hjGq82Me+q1aQ==}
+  '@nuxt/ui@4.13.3':
+    resolution: {integrity: sha512-XQmJKGuUzc3b1U8AfjoaaAQ8rNT8+UiPeOyqK0yCi6pQf/jbpyEpzdFuqsJLxeZ5NbgHv8quB692Ef6hMRmJYg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@inertiajs/vue3': ^2.0.7 || ^3
@@ -6592,7 +6592,7 @@ snapshots:
       rc9: 3.1.0
       std-env: 4.3.0
 
-  '@nuxt/ui@4.13.2(9cfb23592a02fb7bbd0fe4dde87302d8)':
+  '@nuxt/ui@4.13.3(9cfb23592a02fb7bbd0fe4dde87302d8)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@iconify/vue': 5.0.5(vue@3.5.46(typescript@6.0.3))
